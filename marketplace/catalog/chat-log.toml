@@ -2,6 +2,25 @@ schema-version = 2
 id = "chat-log"
 
 [[releases]]
+version = "2.0.4"
+api-version = "1.0"
+dmcbk = ">=0.1.0-preview.11 <0.2.0"
+umpk = ">=0.10.0-beta.2 <0.11.0"
+framework = "net10.0"
+needs = [ "commands", ]
+yanked = false
+requires = {  }
+optional = {  }
+hosts = {  }
+
+[[releases.assets]]
+kind = "compiled"
+target = "any"
+url = "https://github.com/MCCTeam/Marketplace/releases/download/plugin%2Fchat-log%2Fv2.0.4/chat-log-2.0.4-compiled-any.zip"
+sha256 = "b0e038aaa00ff0dd3572ad3b119ebcfa09e336cdde9b349cb9e2d6950d6a0477"
+
+
+[[releases]]
 version = "2.0.2"
 api-version = "1.0"
 dmcbk = ">=0.1.0-preview.7 <0.2.0"

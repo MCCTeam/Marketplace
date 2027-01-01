@@ -2,6 +2,25 @@ schema-version = 2
 id = "llm-test"
 
 [[releases]]
+version = "0.2.4"
+api-version = "1.0"
+dmcbk = ">=0.1.0-preview.11 <0.2.0"
+umpk = ">=0.10.0-beta.2 <0.11.0"
+framework = "net10.0"
+needs = [ "commands", ]
+yanked = false
+requires = { llm-core = "^0.2.4" }
+optional = {  }
+hosts = {  }
+
+[[releases.assets]]
+kind = "compiled"
+target = "any"
+url = "https://github.com/MCCTeam/Marketplace/releases/download/plugin%2Fllm-test%2Fv0.2.4/llm-test-0.2.4-compiled-any.zip"
+sha256 = "99b7665c9c46baee8a06864d4653d32461bae1a6a39297b5b859d7f0acbb3cca"
+
+
+[[releases]]
 version = "0.2.2"
 api-version = "1.0"
 dmcbk = ">=0.1.0-preview.7 <0.2.0"

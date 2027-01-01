@@ -2,6 +2,25 @@ schema-version = 2
 id = "replay-capture"
 
 [[releases]]
+version = "2.0.4"
+api-version = "1.0"
+dmcbk = ">=0.1.0-preview.11 <0.2.0"
+umpk = ">=0.10.0-beta.2 <0.11.0"
+framework = "net10.0"
+needs = [ "commands", ]
+yanked = false
+requires = {  }
+optional = {  }
+hosts = {  }
+
+[[releases.assets]]
+kind = "compiled"
+target = "any"
+url = "https://github.com/MCCTeam/Marketplace/releases/download/plugin%2Freplay-capture%2Fv2.0.4/replay-capture-2.0.4-compiled-any.zip"
+sha256 = "699aa2ed72e4c7aa5f72c9ffbcf2fa6d9dfa7152d4a9f02164c90cdca7c0c484"
+
+
+[[releases]]
 version = "2.0.2"
 api-version = "1.0"
 dmcbk = ">=0.1.0-preview.7 <0.2.0"

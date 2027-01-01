@@ -2,6 +2,25 @@ schema-version = 2
 id = "follow-player"
 
 [[releases]]
+version = "2.0.4"
+api-version = "1.0"
+dmcbk = ">=0.1.0-preview.11 <0.2.0"
+umpk = ">=0.10.0-beta.2 <0.11.0"
+framework = "net10.0"
+needs = [ "commands", ]
+yanked = false
+requires = {  }
+optional = {  }
+hosts = {  }
+
+[[releases.assets]]
+kind = "compiled"
+target = "any"
+url = "https://github.com/MCCTeam/Marketplace/releases/download/plugin%2Ffollow-player%2Fv2.0.4/follow-player-2.0.4-compiled-any.zip"
+sha256 = "a41d7da8d921e4ee5856efc84d2eaea1885f3e1c563b24e4d49cdecc4011530b"
+
+
+[[releases]]
 version = "2.0.2"
 api-version = "1.0"
 dmcbk = ">=0.1.0-preview.7 <0.2.0"
