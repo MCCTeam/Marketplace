@@ -21,7 +21,7 @@ If `/plugins marketplace list` does not show `official`, add it first:
 
 Replace `auto-fishing` with a plugin ID from the table below. Read its linked manual to configure it. Use `/plugins list` to check which plugins are active.
 
-New releases become installable after CI publishes their archives and updates the catalogue. Current releases need an MCC build that uses DMCBK preview.7 or later.
+New releases become installable after CI publishes their archives and updates the catalogue. Current releases need an MCC build that uses DMCBK preview.11 or later.
 
 To check for updates later:
 
@@ -76,7 +76,7 @@ dotnet format Marketplace.slnx --verify-no-changes --no-restore
 python3 -m unittest discover -s tests/release -v
 ```
 
-For an existing clone, run `git submodule update --init --recursive`. Builds restore DMCBK `0.1.0-preview.8` and UMPK `0.9.0-beta.7` from NuGet.org. The UMPK and DMCBK submodules provide source references for development; they do not supply build dependencies. MCC-Skills supplies the shared agent skills through `.skills`, `.codex/skills`, `.agents/skills` and `.claude/skills`.
+For an existing clone, run `git submodule update --init --recursive`. Builds restore DMCBK `0.1.0-preview.11` and UMPK `0.10.0-beta.2` from NuGet.org. The UMPK and DMCBK submodules provide source references for development; they do not supply build dependencies. MCC-Skills supplies the shared agent skills through `.skills`, `.codex/skills`, `.agents/skills` and `.claude/skills`.
 
 | Folder | Contents |
 | --- | --- |
