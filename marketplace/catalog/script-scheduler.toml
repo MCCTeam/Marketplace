@@ -2,6 +2,25 @@ schema-version = 2
 id = "script-scheduler"
 
 [[releases]]
+version = "2.0.5"
+api-version = "1.0"
+dmcbk = ">=0.1.0-preview.12 <0.2.0"
+umpk = ">=0.12.0-beta <0.13.0"
+framework = "net10.0"
+needs = [ "commands", ]
+yanked = false
+requires = {  }
+optional = {  }
+hosts = {  }
+
+[[releases.assets]]
+kind = "compiled"
+target = "any"
+url = "https://github.com/MCCTeam/Marketplace/releases/download/plugin%2Fscript-scheduler%2Fv2.0.5/script-scheduler-2.0.5-compiled-any.zip"
+sha256 = "298486c79c5cc6570391c7e836bc9f202e4b5d5f8ecc99fd5f6dff951da60051"
+
+
+[[releases]]
 version = "2.0.4"
 api-version = "1.0"
 dmcbk = ">=0.1.0-preview.11 <0.2.0"

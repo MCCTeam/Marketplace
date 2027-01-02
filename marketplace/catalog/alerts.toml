@@ -2,6 +2,25 @@ schema-version = 2
 id = "alerts"
 
 [[releases]]
+version = "3.0.5"
+api-version = "1.0"
+dmcbk = ">=0.1.0-preview.12 <0.2.0"
+umpk = ">=0.12.0-beta <0.13.0"
+framework = "net10.0"
+needs = [ "commands", ]
+yanked = false
+requires = {  }
+optional = { llm-core = "^0.2.5" }
+hosts = {  }
+
+[[releases.assets]]
+kind = "compiled"
+target = "any"
+url = "https://github.com/MCCTeam/Marketplace/releases/download/plugin%2Falerts%2Fv3.0.5/alerts-3.0.5-compiled-any.zip"
+sha256 = "c04e0e2bd9d9d40a68304a90cd2ba074713d7454eb9f85a4645a0645934a90dd"
+
+
+[[releases]]
 version = "3.0.4"
 api-version = "1.0"
 dmcbk = ">=0.1.0-preview.11 <0.2.0"

@@ -2,6 +2,25 @@ schema-version = 2
 id = "auto-relog"
 
 [[releases]]
+version = "2.0.5"
+api-version = "1.0"
+dmcbk = ">=0.1.0-preview.12 <0.2.0"
+umpk = ">=0.12.0-beta <0.13.0"
+framework = "net10.0"
+needs = [ "commands", ]
+yanked = false
+requires = {  }
+optional = {  }
+hosts = {  }
+
+[[releases.assets]]
+kind = "compiled"
+target = "any"
+url = "https://github.com/MCCTeam/Marketplace/releases/download/plugin%2Fauto-relog%2Fv2.0.5/auto-relog-2.0.5-compiled-any.zip"
+sha256 = "8eb5b2dbc5e12ddb1a8d4b0afd2b5a461ac6535cb7e7691c86677f18259dcc9d"
+
+
+[[releases]]
 version = "2.0.4"
 api-version = "1.0"
 dmcbk = ">=0.1.0-preview.11 <0.2.0"
