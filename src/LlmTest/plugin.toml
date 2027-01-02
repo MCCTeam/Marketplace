@@ -2,17 +2,17 @@ schema-version = 2
 kind = "compiled"
 target = "any"
 framework = "net10.0"
-dmcbk = ">=0.1.0-preview.11 <0.2.0"
-umpk = ">=0.10.0-beta.2 <0.11.0"
+dmcbk = ">=0.1.0-preview.12 <0.2.0"
+umpk = ">=0.12.0-beta <0.13.0"
 needs = ["commands"]
 # llm-test - exercises llm-core through its public contract. Test only, never ship enabled.
 id = "llm-test"
-version = "0.2.4"
+version = "0.2.5"
 entry = "DMCBK.OfficialPlugins.LlmTest.dll"
 api-version = "1.0"
 
 [requires]
-llm-core = "^0.2.4"
+llm-core = "^0.2.5"
 
 [meta]
 description = "Drives the shared LLM service and writes results to data/ for tests."
