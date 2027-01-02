@@ -2,14 +2,14 @@ schema-version = 2
 kind = "compiled"
 target = "any"
 framework = "net10.0"
-dmcbk = ">=0.1.0-preview.11 <0.2.0"
-umpk = ">=0.10.0-beta.2 <0.11.0"
+dmcbk = ">=0.1.0-preview.12 <0.2.0"
+umpk = ">=0.12.0-beta <0.13.0"
 needs = ["commands"]
 # Needs a Discord Application ID in settings.toml and a running Discord client on the same machine.
 # With no ApplicationId set the plugin self-disables and logs why.
 # See /man writing-plugins for what each manifest field means.
 id = "discord-rpc"
-version = "2.0.4"
+version = "2.0.5"
 entry = "DMCBK.OfficialPlugins.DiscordRpc.dll"
 api-version = "1.0"
 

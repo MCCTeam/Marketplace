@@ -84,4 +84,4 @@ Use **Release plugin** → **Run workflow** with the same annotated tag for a pa
 
 Set `yanked = true` to withdraw a bad release from ordinary new installs. Retain its catalogue record and archive for existing locks and rollback. A rollback restores plugin selections; it cannot undo game actions or external messages already sent by a plugin.
 
-The imported catalogue records refer to unavailable assets in the former repository. They remain yanked. The prepared patch versions publish new assets here and require DMCBK `0.1.0-preview.11` and UMPK `0.10.0-beta.2` or later within their declared ranges.
+The imported catalogue records refer to unavailable assets in the former repository. They remain yanked. The prepared patch versions publish new assets here and require DMCBK `0.1.0-preview.12` and UMPK `0.12.0-beta` or later within their declared ranges.

@@ -74,3 +74,21 @@ The `chore/umpk-0.10.0-beta.2-dmcbk-preview.11` branch uses published DMCBK `0.1
 | MCP HTTP authentication | Rejected unauthenticated access and completed authenticated initialization |
 
 The session used in-memory protocol frames, with external AI-provider calls disabled. No real server was used. The PR workflow runs the other native and cross-build targets. The checked-in published catalogue and its history are unchanged. Plugin publication follows merge and successful master validation.
+
+## Dependency update, 2027-01-02
+
+The `chore/umpk-0.12.0-beta-dmcbk-preview.12` branch uses published DMCBK `0.1.0-preview.12` and UMPK `0.12.0-beta`, restored from NuGet.org into a fresh package cache. Linux x64 validation used .NET SDK `11.0.100` with `DOTNET_ROLL_FORWARD=Major`, in a copy of the sources without `global.json`, because SDK `10.0.401` was not installed. The PR workflow uses the pinned SDK. All 25 plugin versions received a patch bump, and their compatibility floors now require these library releases. LlmTest requires `llm-core` `^0.2.5`; Alerts uses the same range for its optional provider. No plugin or test source needed a change.
+
+| Check | Result |
+| --- | --- |
+| Release build | Zero warnings and errors |
+| Plugin tests and count gate | 773 passed, zero failed or skipped |
+| Release tooling tests | 19 passed |
+| Formatting and manifest validation | Passed |
+| Rehearsal archives | All 25 passed verification |
+| Rehearsal catalogue merge | All earlier releases retained, one new release per plugin |
+| Independent authoring templates | Compiled and mixed examples built from NuGet packages |
+| Self-contained Linux x64 archive host | All 25 loaded, activated and handled a scripted session |
+| MCP HTTP authentication | Rejected unauthenticated access and completed authenticated initialization |
+
+The session used in-memory protocol frames, with external AI-provider calls disabled. No real server was used. The PR workflow runs the other native and cross-build targets. The checked-in published catalogue and its history are unchanged. Plugin publication follows merge and successful master validation.
